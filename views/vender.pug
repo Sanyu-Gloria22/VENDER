@@ -55,9 +55,9 @@ head
             th PRICE(UGX)
             th QUANTITY
         tbody
-          each product, index in products
+          each product, i in products
             tr
-              td #{index + 645341}
+              td #{'#' + (6453410 + i)}
               td #{product.productName}
               td #{product.category}
               td #{product.price.toLocaleString()}
